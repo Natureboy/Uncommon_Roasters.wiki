@@ -19,3 +19,6 @@ To assure a functional and light weight design upon completion of this project t
 * Rating / Sharing: Student suggestions / input (wish-list item)
 * Favorites options: A way to save your outcome
 * Saved Brew Combo: Saved receipt for quick timer enabler
+
+
+Link to [Prospectus](https://docs.google.com/a/mail.gvsu.edu/document/d/1-S_16qJUDSY0YTe02ZClMf-Y_6QdwE02XF6R2bV_mms/edit?usp=sharing)
