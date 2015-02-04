@@ -1,3 +1,15 @@
+2/3/2015 - 6 - 8 PM - 2 Hours - Worked on design document and group member critique #2
+
+1/28/2015 - 4 PM - 5PM - 1 Hour - Group meeting to work on design document and assign project responsibilities.
+
+1/27/2015 - 4 PM - 6 PM - 2 Hours - Worked on creating a default project and setting it up with Android Studio and Github.
+
+1/26/2015 - 4 PM - 5 - 1 Hour - Attended Design critique to receive feedback and give others feedback on current design choices and ideas.
+
+1/25/2015 5- 6 PM - 1 Hour - Worked on some basic screen concepts for design critique session
+
+1/23/2015 - 12 PM - 1 PM - 1 Hour -Meeting with client to discuss project objectives
+
 1/17/2015 - 5 PM - 6 PM - 1 Hour - Setup default android project template with github 
 
 1/13/2015 - Added as a collaborator to the Uncommon_Roasters repo.
