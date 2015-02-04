@@ -2,7 +2,7 @@
 
 1/28/2015 - 4 PM - 5PM - 1 Hour - Group meeting to work on design document and assign project responsibilities.
 
-1/27/2015 - 4 PM - 6 PM - 2 Hours - Worked on creating a default project and setting it up with Android Studio and Github.
+1/27/2015 - 4 PM - 6 PM - 2 Hours - Worked on creating a default project and setting it up with Android Studio and Github. Found problems with the upload from 1/17/2015 and redid the project.
 
 1/26/2015 - 4 PM - 5 - 1 Hour - Attended Design critique to receive feedback and give others feedback on current design choices and ideas.
 
