@@ -1,1 +1,1 @@
-https://docs.google.com/a/mail.gvsu.edu/document/d/1c0WTVk73ofAEAmDqhp1iEhN_-req63EMZWorsFf3ahQ/edit?usp=sharing
+https://docs.google.com/document/d/1c0WTVk73ofAEAmDqhp1iEhN_-req63EMZWorsFf3ahQ/edit?usp=sharing
