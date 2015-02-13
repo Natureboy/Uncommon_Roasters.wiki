@@ -14,3 +14,10 @@ Sunday, January 25th, 2015 14:00-15:15: Worked on design critique for class.
 
 Wednesday, January 28th, 2015 16:00-17:15: Worked on design document with group.
 
+Tuesday, February 3rd, 2015 21:00-22:00: Went over design documents before turning it in.
+
+Thursday, February 5th, 2015 18:00-19:00: Worked on menu screen of app. Got the four buttons on the page.
+
+Friday, February 13, 2015 10:00-12:00: Added listeners to buttons on the home screen and got website button working.
+ 
+
