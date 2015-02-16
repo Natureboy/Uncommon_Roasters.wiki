@@ -11,4 +11,9 @@ Meeting with teammates to work on design document. Initial project responsibilit
 
 ### 2015-01-31, 4-6pm (2 hrs):
 Read documentation to determine what might be required to implement timer portion of app.
- 
+
+### 2015-02-06, 1:30-2:00pm (.5 hr):
+Progress meeting with client.
+
+### 2015-02-15, 3-8pm (4 hrs):
+Implemented initial timer screen, temporarily as a standalone app (to be refactored into the main app later).
