@@ -1,3 +1,5 @@
+2/16/2015 - 8 - 9 PM - 1 Hour - Worked on updated Gantt chart.
+
 2/16/2015 - 7 - 8 PM - 1 Hour - Worked on Milestone #1 presentation information.
 
 2/3/2015 - 6 - 8 PM - 2 Hours - Worked on design document and group member critique #2
