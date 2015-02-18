@@ -1,1 +1,0 @@
-[Milestone 1 Report](https://docs.google.com/document/d/1jHc3OT5JxuJNpXRvkufysqK7rt3pnq6u-lgkvWb1hZg/edit?usp=sharing)
