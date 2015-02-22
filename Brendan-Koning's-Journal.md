@@ -1,3 +1,9 @@
+2/21/2015 - 9 - 10 PM - 1 Hour - Continued Work on the Brew Screen
+
+2/21/2015 - 4 - 5:30 PM - 1.5 Hours - Worked on the Brew Screen
+
+2/20/2015 - 1:30 - 2:15 PM - 0.75 Hours - Progress Meeting with the Client
+
 2/16/2015 - 8 - 9 PM - 1 Hour - Worked on updated Gantt chart.
 
 2/16/2015 - 7 - 8 PM - 1 Hour - Worked on Milestone #1 presentation information.
