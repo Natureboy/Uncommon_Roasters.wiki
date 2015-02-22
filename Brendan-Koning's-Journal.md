@@ -1,3 +1,5 @@
+2/21/2015 - 11 PM - 12:45 AM - 1.75 Hours - Created Basic Recipe Object, gave functionality to the brew button on the Dial-In page.
+
 2/21/2015 - 9 - 10 PM - 1 Hour - Continued Work on the Brew Screen
 
 2/21/2015 - 4 - 5:30 PM - 1.5 Hours - Worked on the Brew Screen
