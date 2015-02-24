@@ -20,4 +20,4 @@ Thursday, February 5th, 2015 18:00-19:00: Worked on menu screen of app. Got the 
 
 Friday, February 13, 2015 10:00-12:00: Added listeners to buttons on the home screen and got website button working.
  
-Monday, February 23rd, 2015 16:00-18:00: Researched and began working on handling different screen sizes. 
+Monday, February 23rd, 2015 17:00-19:30: Researched and began working on handling different screen sizes. Wrote methods to determine screen size and density. 
