@@ -1,3 +1,5 @@
+2/23/2015 - 7 - 8:30 PM - 1.5 Hours - Change relative object positioning on the Dial in screen so that on some devices the screen elements aren't on top of each other or off the screen entirely.
+
 2/21/2015 - 11 PM - 12:45 AM - 1.75 Hours - Created Basic Recipe Object, gave functionality to the brew button on the Dial-In page.
 
 2/21/2015 - 9 - 10 PM - 1 Hour - Continued Work on the Brew Screen
