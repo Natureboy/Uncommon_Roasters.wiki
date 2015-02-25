@@ -1,3 +1,5 @@
+2/25/2015 - 10 - 2 PM - 3 Hours - Added a spinner and worked on setting up the database. It seems more complicated than anticipated and has a couple different implementation styles. Currently finding the best way to implement.
+
 2/23/2015 - 7 - 8:30 PM - 1.5 Hours - Change relative object positioning on the Dial in screen so that on some devices the screen elements aren't on top of each other or off the screen entirely.
 
 2/21/2015 - 11 PM - 12:45 AM - 1.75 Hours - Created Basic Recipe Object, gave functionality to the brew button on the Dial-In page.
