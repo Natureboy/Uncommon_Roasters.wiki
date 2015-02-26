@@ -1,3 +1,5 @@
+2/26/2015 - 5 - 6 PM - 1 Hour - Linked together the newly added CountDown timer with the Dial-in Activity. The CountDown now gets its time value from the dial-in activity.
+
 2/25/2015 - 10 - 2 PM - 3 Hours - Added a spinner and worked on setting up the database. It seems more complicated than anticipated and has a couple different implementation styles. Currently finding the best way to implement.
 
 2/23/2015 - 7 - 8:30 PM - 1.5 Hours - Change relative object positioning on the Dial in screen so that on some devices the screen elements aren't on top of each other or off the screen entirely.
