@@ -1,3 +1,5 @@
+2/27/2015 - 8 - 9 PM - More database work.
+
 2/27/2015 - 1 - 2:30 - 1.5 Hours - Changed some Dial-In logic. Prep for client meeting and client meeting. Created a quick preview video of the app currently running at https://www.youtube.com/watch?v=qlnP_4x6nVA
 
 2/26/2015 - 9:30 - 10:45 1.25 Hours - Removed WIP database files and replaced them with cleaner files. Database works and can be accessed, but currently doesn't have any data and only one table. Remaining tables will be implemented followed by predetermined data being inserted into the tables.
