@@ -1,4 +1,6 @@
-2/27/2015 - 8 - 9 PM - More database work.
+2/28/2015 - 4 - 4:45 - 0.75 Hours - Database work, initial data can now be added.
+
+2/27/2015 - 8 - 9 PM - 1 Hour - More database work.
 
 2/27/2015 - 1 - 2:30 - 1.5 Hours - Changed some Dial-In logic. Prep for client meeting and client meeting. Created a quick preview video of the app currently running at https://www.youtube.com/watch?v=qlnP_4x6nVA
 
