@@ -1,3 +1,5 @@
+3/1/2015 - 11 - 12 PM - 1 Hour - Created "Brews" screen, researched using a listview.
+
 2/28/2015 - 6 - 7 PM - 1 Hour - Integrated database with the Countdown Timer.
 
 2/28/2015 - 4 - 4:45 - 0.75 Hours - Database work, initial data can now be added.
