@@ -23,3 +23,5 @@ Friday, February 13, 2015 10:00-12:00: Added listeners to buttons on the home sc
 Monday, February 23rd, 2015 17:00-19:30: Researched and began working on handling different screen sizes. Wrote methods to determine screen size and density. 
 
 Monday, March 2nd, 2015 12:00-15:00: Worked on adding mock icons to home screen and updating look of main screen to match the company website. 
+
+Tuesday , March 3rd, 2015 13:00-14:30: Worked on updating other screens to match the updated main screen. 
