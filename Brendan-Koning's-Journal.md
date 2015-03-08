@@ -1,3 +1,5 @@
+3/8/2015 - 3:30 - 5:30 - 2 Hours - Added a timer events table in the database, implemented mechanism to pass the timer events to the timer screen.
+
 3/1/2015 - 11 - 12 PM - 1 Hour - Created "Brews" screen, researched using a listview.
 
 2/28/2015 - 6 - 7 PM - 1 Hour - Integrated database with the Countdown Timer.
