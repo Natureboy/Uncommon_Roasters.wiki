@@ -1,3 +1,5 @@
+3/9/2015 - 6:30 - 7:30 - 1 Hour - Worked on brews screen. Currently is setup to query the database for a list of recipes to display in a list.
+
 3/8/2015 - 3:30 - 5:30 - 2 Hours - Added a timer events table in the database, implemented mechanism to pass the timer events to the timer screen.
 
 3/1/2015 - 11 - 12 PM - 1 Hour - Created "Brews" screen, researched using a listview.
