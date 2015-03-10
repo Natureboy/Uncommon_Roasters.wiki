@@ -27,3 +27,5 @@ Monday, March 2nd, 2015 12:00-15:00: Worked on adding mock icons to home screen 
 Tuesday, March 3rd, 2015 13:00-14:30: Worked on updating other screens to match the updated main screen.
 
 Wednesday, March 4th, 2015 13:00-14:30: Began work on FAQ screen.  
+
+Monday March 9th, 2015 18:30-21:00: Got a functioning FAQ screen. Sizing still needs to be adjusted and banner needs to be added
