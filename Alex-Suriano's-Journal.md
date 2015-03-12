@@ -29,3 +29,6 @@ Tuesday, March 3rd, 2015 13:00-14:30: Worked on updating other screens to match 
 Wednesday, March 4th, 2015 13:00-14:30: Began work on FAQ screen.  
 
 Monday March 9th, 2015 18:30-21:00: Got a functioning FAQ screen. Sizing still needs to be adjusted and banner needs to be added
+
+Wednesday, March 11th, 2015 16:00-17:00: Met with group members to iron out details of what needed to be done and made a few minor tweaks. 
+
