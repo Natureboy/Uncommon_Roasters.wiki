@@ -24,3 +24,11 @@
 ### 2015-02-25 (1.5 hrs)
 **4-5pm:** Group meeting to discuss project.  
 **7:30-8pm:** Moved timer screen into main app.
+
+### 2015-03-09 (1 hr)
+**12:30-2:30pm:** Added code to make timer blink if a specific boolean is set.
+
+### 2015-03-11 (5 hrs)
+**12-2pm:** Worked on getting instructions from the Dial In screen to display at appropriate times on the timer screen.  
+**4-5pm:** Group meeting.  
+**9:30-11:30pm:** Updated timer screen so that the phone will not automatically go to sleep while on that screen. Also added functionality to determine parent activity so that the up button on the action bar will function appropriately.
