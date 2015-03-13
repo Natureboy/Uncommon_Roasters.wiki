@@ -32,3 +32,6 @@
 **12-2pm:** Worked on getting instructions from the Dial In screen to display at appropriate times on the timer screen.  
 **4-5pm:** Group meeting.  
 **9:30-11:30pm:** Updated timer screen so that the phone will not automatically go to sleep while on that screen. Also added functionality to determine parent activity so that the up button on the action bar will function appropriately.
+
+### 2015-03-12 (1.5 hrs)
+**9:30-11pm:** Added a placeholder "alert" of flashing the instruction TextView when a new instruction is displayed. Also worked on making the instruction TextView more noticeable.  
