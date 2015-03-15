@@ -1,4 +1,8 @@
-3/1//2015 - 4 - 5:30 - Group meeting.
+3/14/2015 - 10 - 11 PM - 1 Hour - Worked on dial-in screen appearance. 
+
+3/13/2015 - 12 - 1 PM - 1 Hour - In person meeting at Uncommon Roasters.
+
+3/11/2015 - 4 - 5:30 - Group meeting.
 
 3/10/2015 - 4 - 5 - 1 Hour - Added new "Press Pot" recipes.
 
