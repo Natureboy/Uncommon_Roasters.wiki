@@ -1,3 +1,7 @@
+3/15/2015 - 6 - 8:45 PM - 2.75 Hours - Enhanced Brews screen with icons, fixed memory leak.
+
+3/15/2015 - 12 PM - 2 PM - 2 Hours - Added favorites table to database and functionality for users to mark their favorite brews.
+
 3/14/2015 - 10 - 11 PM - 1 Hour - Worked on dial-in screen appearance. 
 
 3/13/2015 - 12 - 1 PM - 1 Hour - In person meeting at Uncommon Roasters.
