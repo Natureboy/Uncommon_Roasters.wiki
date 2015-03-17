@@ -32,3 +32,7 @@ Monday March 9th, 2015 18:30-21:00: Got a functioning FAQ screen. Sizing still n
 
 Wednesday, March 11th, 2015 16:00-17:00: Met with group members to iron out details of what needed to be done and made a few minor tweaks. 
 
+Friday, March 13th, 2015 12:00-1:00: Met with client and went over progress. 
+
+Monday, March 16th, 2015 20:00-22:30: Added activity bar to FAQ page and made an About Us page. About Us page needs to be made accessible from app.  
+
