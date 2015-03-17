@@ -1,3 +1,7 @@
+3/17/2015 - 7:15 - 8:15 - 1 Hour - Worked on an intermediate screen to be able to provide the user with more information about the brew they are going to do and what they need. Still WIP.
+
+3/16/2015 - 5:30 - 6:45 - 1.25 Hours - Group meeting to work on Milestone Meeting presentation.
+
 3/15/2015 - 6 - 8:45 PM - 2.75 Hours - Enhanced Brews screen with icons, fixed memory leak.
 
 3/15/2015 - 12 PM - 2 PM - 2 Hours - Added favorites table to database and functionality for users to mark their favorite brews.
