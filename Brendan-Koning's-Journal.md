@@ -1,4 +1,6 @@
-3/17/2015 - 7:15 - 8:15 - 1 Hour - Worked on an intermediate screen to be able to provide the user with more information about the brew they are going to do and what they need. Still WIP.
+3/17/2015 - 10 PM - 3 AM - 5 Hours - Worked on improving the Brew screen. Worked on the database and added a new Recent table. Worked on a quick demo video for the milestone meeting.
+
+3/16/2015 - 7:15 - 8:15 - 1 Hour - Worked on an intermediate screen to be able to provide the user with more information about the brew they are going to do and what they need. Still WIP.
 
 3/16/2015 - 5:30 - 6:45 - 1.25 Hours - Group meeting to work on Milestone Meeting presentation.
 
