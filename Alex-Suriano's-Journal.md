@@ -36,3 +36,7 @@ Friday, March 13th, 2015 12:00-1:00: Met with client and went over progress.
 
 Monday, March 16th, 2015 20:00-22:30: Added activity bar to FAQ page and made an About Us page. About Us page needs to be made accessible from app.  
 
+Tuesday, March 17th, 2015 20:00-22:00: Figured out how to get the FAQ and About Us pages accessible from the menu on every screen. 
+
+Friday, March 20th, 2015 13:00-14:00: Worked on figuring out Google Analytics
+
