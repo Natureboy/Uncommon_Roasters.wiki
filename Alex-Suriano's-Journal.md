@@ -40,3 +40,7 @@ Tuesday, March 17th, 2015 20:00-22:00: Figured out how to get the FAQ and About 
 
 Friday, March 20th, 2015 13:00-14:00: Worked on figuring out Google Analytics
 
+Wednesday, March 25th 19:00-23:00: Played around with FAQ screen. Made a Contact Us page with links to all UCR social media. 
+
+Thursday, March 26th 19:30-21:00: Finished adding the Contact us page to all other pages of the app. Added a few more things to the about us page.
+
