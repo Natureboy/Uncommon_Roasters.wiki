@@ -34,4 +34,14 @@
 **9:30-11:30pm:** Updated timer screen so that the phone will not automatically go to sleep while on that screen. Also added functionality to determine parent activity so that the up button on the action bar will function appropriately.
 
 ### 2015-03-12 (1.5 hrs)
-**9:30-11pm:** Added a placeholder "alert" of flashing the instruction TextView when a new instruction is displayed. Also worked on making the instruction TextView more noticeable.  
+**9:30-11pm:** Added a placeholder "alert" of flashing the instruction TextView when a new instruction is displayed. Also worked on making the instruction TextView more noticeable.
+
+### 2015-03-17 (2 hrs)
+**1:30-2:30pm:** Worked on implementing whole-screen flash as notification. 
+**5:30-6:30pm:** Completed whole-screen flash, other timer screen improvements. 
+
+### 2015-03-19 to 2015-03-25
+Experienced a critical hardware failure on main development computer; unable to work directly on project during this time.
+
+### 2015-03-27 (.5 hrs)
+**2:00-2:30pm:** Progress meeting with client. 
