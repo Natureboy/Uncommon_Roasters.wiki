@@ -1,3 +1,5 @@
+3/23/2015 - 10 - 12 AM - 2 Hours - Added cancel button to naming a favorite brew, fixed a crashing error.
+
 3/17/2015 - 10 PM - 3 AM - 5 Hours - Worked on improving the Brew screen. Worked on the database and added a new Recent table. Worked on a quick demo video for the milestone meeting.
 
 3/16/2015 - 7:15 - 8:15 - 1 Hour - Worked on an intermediate screen to be able to provide the user with more information about the brew they are going to do and what they need. Still WIP.
