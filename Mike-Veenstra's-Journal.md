@@ -37,8 +37,8 @@
 **9:30-11pm:** Added a placeholder "alert" of flashing the instruction TextView when a new instruction is displayed. Also worked on making the instruction TextView more noticeable.
 
 ### 2015-03-17 (2 hrs)
-**1:30-2:30pm:** Worked on implementing whole-screen flash as notification. 
-**5:30-6:30pm:** Completed whole-screen flash, other timer screen improvements. 
+**1:30-2:30pm:** Worked on implementing whole-screen flash as notification.  
+**5:30-6:30pm:** Completed whole-screen flash, other timer screen improvements.  
 
 ### 2015-03-19 to 2015-03-25
 Experienced a critical hardware failure on main development computer; unable to work directly on project during this time.
@@ -47,4 +47,4 @@ Experienced a critical hardware failure on main development computer; unable to 
 **2:00-2:30pm:** Progress meeting with client. 
 
 ### 2015-03-28 (2 hrs)
-**12:00-2:00pm:** Began implementing system notifications for timer. 
+**12:00-2:00pm:** Began implementing system notifications for timer.  
