@@ -45,3 +45,6 @@ Experienced a critical hardware failure on main development computer; unable to 
 
 ### 2015-03-27 (.5 hrs)
 **2:00-2:30pm:** Progress meeting with client. 
+
+### 2015-03-28 (2 hrs)
+**12:00-2:00pm:** Began implementing system notifications for timer. 
