@@ -50,5 +50,6 @@ Experienced a critical hardware failure on main development computer; unable to 
 **12:00-2:00pm:** Began implementing system notifications for timer.  
 **10:00-11:00pm:** Investigated visual bugs when running on a low-resolution device.  
 
-### 2015-03-29 (.5 hrs)
-**9:00-9:30am:** Added sound to notifications
+### 2015-03-29 (3 hrs)
+**9:00-9:30am:** Added sound to notifications.  
+**3:30-6:00pm:** Worked on fixing some critical visual bugs for low-resolution/small screens.  
