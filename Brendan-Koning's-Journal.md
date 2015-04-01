@@ -1,6 +1,10 @@
-3/28/2015 - 3 - 5 - 2 Hours - Fixed a database problem and worked on the brew screen to make it look better. Attempted to get ExpandableListView working, but it seems to be more complicated than simply changing the view type. Currently shelved those related changes.
+3/31/2015 - 8:30 - 11 PM - 2.5 Hours - Implemented the ExpandableListView for the Brew Screen, Brew button and favorite button do not work currently on the Favorites screen, they still do on the Recent screen.
 
-3/28/ 2015 - 12 - 2:15 - 2.25 Hours - Group work on Design Critique and notifications
+3/31/2015 - 5 PM - 6 PM - 1 Hour - Worked on Design presentation
+
+3/28/2015 - 3PM - 5PM - 2 Hours - Fixed a database problem and worked on the brew screen to make it look better. Attempted to get ExpandableListView working, but it seems to be more complicated than simply changing the view type. Currently shelved those related changes.
+
+3/28/ 2015 - 12 - 2:15PM - 2.25 Hours - Group work on Design Critique and notifications
 
 3/23/2015 - 10 - 12 AM - 2 Hours - Added cancel button to naming a favorite brew, fixed a crashing error.
 
