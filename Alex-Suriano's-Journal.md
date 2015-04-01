@@ -44,3 +44,8 @@ Wednesday, March 25th 19:00-23:00: Played around with FAQ screen. Made a Contact
 
 Thursday, March 26th 19:30-21:00: Finished adding the Contact us page to all other pages of the app. Added a few more things to the about us page.
 
+Monday, March 30th 14:00-17:00: Scrapped the old FAQ page and began work on a new design. 
+
+Tuesday, March 31st 17:00-18:00/ 21:00-22:30: Worked on figuring out FAQ screen and worked on some UI issues on various screens. 
+
+
