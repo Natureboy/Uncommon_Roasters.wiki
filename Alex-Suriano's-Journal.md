@@ -48,4 +48,5 @@ Monday, March 30th 14:00-17:00: Scrapped the old FAQ page and began work on a ne
 
 Tuesday, March 31st 17:00-18:00/ 21:00-22:30: Worked on figuring out FAQ screen and worked on some UI issues on various screens. 
 
+Wednesday, April 1st 21:00-22:00: Worked a bit more on FAQ screen and merged back into master branch.
 
