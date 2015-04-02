@@ -1,3 +1,5 @@
+4/1/2015 - 10 - 11:15 - 1.25 Hours - Worked on adding favoriting and Brewing functionality to the Favorites page. Not currently functional.
+
 3/31/2015 - 8:30 - 11 PM - 2.5 Hours - Implemented the ExpandableListView for the Brew Screen, Brew button and favorite button do not work currently on the Favorites screen, they still do on the Recent screen.
 
 3/31/2015 - 5 PM - 6 PM - 1 Hour - Worked on Design presentation
