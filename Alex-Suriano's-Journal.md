@@ -50,3 +50,4 @@ Tuesday, March 31st 17:00-18:00/ 21:00-22:30: Worked on figuring out FAQ screen 
 
 Wednesday, April 1st 21:00-22:00: Worked a bit more on FAQ screen and merged back into master branch.
 
+Saturday, April 5th 14:00-15:00: Worked on M3 presentation and report.
