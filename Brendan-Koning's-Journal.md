@@ -1,3 +1,5 @@
+4/10/2015 - 3 - 6 PM - 3 Hours - Worked on Brews screen layout, worked on preview video.
+
 4/6/2015 - 11 - 2 PM - 3 Hours - Worked on Milestone 3 materials, adjusted the layout of the Brews screen.
 
 4/1/2015 - 10 - 11:15 - 1.25 Hours - Worked on adding favoriting and Brewing functionality to the Favorites page. Not currently functional.
