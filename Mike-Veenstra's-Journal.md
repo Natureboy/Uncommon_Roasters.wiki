@@ -53,3 +53,15 @@ Experienced a critical hardware failure on main development computer; unable to 
 ### 2015-03-29 (3 hrs)
 **9:00-9:30am:** Added sound to notifications.  
 **3:30-6:00pm:** Worked on fixing some critical visual bugs for low-resolution/small screens.  
+
+### 2015-04-02 (2 hrs)
+**7:00-9:00pm:** Redesigned the layout of the timer screen.
+
+### 2015-04-06 (2 hrs)
+**7:00-9:00pm:** Added notification icon and finalized timer screen.
+
+### 2015-04-07 (2 hrs)
+**8:00-10:00pm:** Adjusted main screen icons to fit better on lower-resolution displays.
+
+### 2015-04-09 (3 hrs)
+**8:00-11:00pm:** Created possible launcher icons for review.  
