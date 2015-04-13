@@ -55,3 +55,5 @@ Saturday, April 4th 14:00-15:00: Worked on M3 presentation and report.
 Monday, April 6th 20:30-22:00: Added button to contact us page (not functional yet), added all text to FAQ page, tweaked main screen, and worked on navigation.  
 
 Wednesday, April 8th 20:30-22:30: Finally got the navigation on the FAQ page working correctly and applied the color scheme.
+
+Monday, April 13th 10:30-13:30: Polished up FAQ page, Added back to home options to every page from drop down, set up Google Analytics account, tried adding code to capture demographic information (status unknown at this time)
