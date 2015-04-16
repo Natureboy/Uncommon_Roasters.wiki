@@ -57,3 +57,8 @@ Monday, April 6th 20:30-22:00: Added button to contact us page (not functional y
 Wednesday, April 8th 20:30-22:30: Finally got the navigation on the FAQ page working correctly and applied the color scheme.
 
 Monday, April 13th 10:30-13:30: Polished up FAQ page, Added back to home options to every page from drop down, set up Google Analytics account, tried adding code to capture demographic information (status unknown at this time)
+
+Tuesday, April 14th 19:00-20:30: Last minute tweaks and started Play Store application.
+
+Wednesday, April 15th 9:00-10:30: Finished Play Store application and Published App.
+
