@@ -62,3 +62,7 @@ Tuesday, April 14th 19:00-20:30: Last minute tweaks and started Play Store appli
 
 Wednesday, April 15th 9:00-10:30: Finished Play Store application and Published App.
 
+Sunday, April 19th 19:00-20:30: Fixed the information and format of the FAQ Page. Added button to take user to Play Store to the contact us screen.
+
+Monday, April 20th 21:00-22:00: Changed button on contact us screen to share link to Play Store page using whatever medium the user chooses. 
+
