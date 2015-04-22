@@ -66,3 +66,5 @@ Sunday, April 19th 19:00-20:30: Fixed the information and format of the FAQ Page
 
 Monday, April 20th 21:00-22:00: Changed button on contact us screen to share link to Play Store page using whatever medium the user chooses. 
 
+Tuesday, April 21st 23:00-23:30: Generated and tested version 1.01 APK. Uploaded update to Play Store.
+
