@@ -1,3 +1,13 @@
+4/21/2015 - 8 - 11 PM - 3 Hours - Worked on paragraphs relating to the database and finalizing and uploading the demonstration video.
+
+4/19/2015 - 9 - 11 PM - 2 hours - Worked on writing paragraphs for the final presentation.
+
+4/17/2015 - 1 PM - 2 PM - 1 Hour - Client Meeting
+
+4/16/2015 - 8 PM - 10 PM - Added new recipes to the database
+
+4/16/2015 - 9 AM - 12 PM - 3 Hours - Participated in Project Day
+
 4/10/2015 - 3 - 6 PM - 3 Hours - Worked on Brews screen layout, worked on preview video.
 
 4/6/2015 - 11 - 2 PM - 3 Hours - Worked on Milestone 3 materials, adjusted the layout of the Brews screen.
