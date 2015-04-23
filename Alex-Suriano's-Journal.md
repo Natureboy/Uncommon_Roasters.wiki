@@ -34,6 +34,8 @@ Wednesday, March 11th, 2015 16:00-17:00: Met with group members to iron out deta
 
 Friday, March 13th, 2015 12:00-1:00: Met with client and went over progress. 
 
+Sunday, March 15th, 2015 21:30-23:00: Worked on M2 presentation.
+
 Monday, March 16th, 2015 20:00-22:30: Added activity bar to FAQ page and made an About Us page. About Us page needs to be made accessible from app.  
 
 Tuesday, March 17th, 2015 20:00-22:00: Figured out how to get the FAQ and About Us pages accessible from the menu on every screen. 
@@ -62,9 +64,13 @@ Tuesday, April 14th 19:00-20:30: Last minute tweaks and started Play Store appli
 
 Wednesday, April 15th 9:00-10:30: Finished Play Store application and Published App.
 
-Sunday, April 19th 19:00-20:30: Fixed the information and format of the FAQ Page. Added button to take user to Play Store to the contact us screen.
+Sunday, April 19th 15:00-17:00/19:00-20:30: Worked on final report/Fixed the information and format of the FAQ Page. Added button to take user to Play Store to the contact us screen.
 
-Monday, April 20th 21:00-22:00: Changed button on contact us screen to share link to Play Store page using whatever medium the user chooses. 
+Monday, April 20th 10:00-15:00/21:00-22:00: Worked on final report/ Changed button on contact us screen to share link to Play Store page using whatever medium the user chooses. 
 
-Tuesday, April 21st 23:00-23:30: Generated and tested version 1.01 APK. Uploaded update to Play Store.
+Tuesday, April 21st 11:00-13:30/23:00-23:30: Worked on final report/Generated and tested version 1.01 APK. Uploaded update to Play Store.
+
+Wednesday, April 22nd 10:00-15:00: Finished up paper, made presentation and practiced presentation. Also made the 1.02 APK.
+
+Total Hours: 83
 
