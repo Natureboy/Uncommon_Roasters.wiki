@@ -1,0 +1,1 @@
+Monday, June 1st, 2015 16:30-18:00: Added the Chemex brewer to database and app. 
